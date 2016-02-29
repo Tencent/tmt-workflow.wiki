@@ -1,4 +1,4 @@
-tmt-Workflow 支持 EJS 模式引擎，在编写 HTML 过程中可以节省下不少的工作量，并且通过 `include`、`for 循环` 等特性减少代码行数，提高代码的可读性。
+**tmt-workflow** 支持 EJS 模式引擎，在编写 HTML 过程中可以节省下不少的工作量，并且通过 `include`、`for 循环` 等特性减少代码行数，提高代码的可读性。
 
 我们采用 EJS 2.0 以上版本：[https://github.com/mde/ejs](https://github.com/mde/ejs)
 
