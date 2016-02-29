@@ -1,4 +1,4 @@
-tmt-Workflow 使用 [browserSync](http://www.browsersync.io/) 模块，勿需安装其他扩展，只需要将 .tmtworkflowrc 按如下配置：
+tmt-workflow 使用 [browserSync](http://www.browsersync.io/) 模块，勿需安装其他扩展，只需要将 `.tmtworkflowrc` 按如下配置：
 ```
     //是否开启自动刷新浏览器
     //available 开启自动刷新
