@@ -57,7 +57,7 @@ REM（Font size of the root element）是指相对于根元素的字体大小的
 
 ##### 2. 雪碧图兼容问题
 
-为避免雪碧图遇到小数计算 bug，设置雪碧图内各个元素之间的间隙为 `4px`，参见[_tasks/TaskBuild.js](https://github.com/weixin/tmt-workflow/blob/master/_tasks/TaskBuild.js#L84)
+为避免雪碧图遇到小数计算 bug，设置雪碧图内各个元素之间的间隙为 `4px`，参见[_tasks/TaskBuildDist.js](https://github.com/weixin/tmt-workflow/blob/master/_tasks/TaskBuildDist.js#L84)
 
 ##### 3. 强制不使用 REM 的预留 hack
 
