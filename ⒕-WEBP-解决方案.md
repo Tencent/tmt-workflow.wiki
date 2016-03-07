@@ -7,7 +7,7 @@
 
 ```
 
-**2. 执行 `gulp build` 即可**
+**2. 执行 `gulp build_dist` 即可**
 
 #### webp 的实现流程
 
