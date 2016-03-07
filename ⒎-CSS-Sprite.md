@@ -1,4 +1,4 @@
-如果你正在使用 tmt-workflow，那么当你运行 `gulp build` 的时候，slice 的目录下的图片将会根据 CSS 的使用自动合并 。
+如果你正在使用 tmt-workflow，那么当你运行 `gulp build_dist` 的时候，slice 的目录下的图片将会根据 CSS 的使用自动合并 。
 
 
 ### 使用介绍
