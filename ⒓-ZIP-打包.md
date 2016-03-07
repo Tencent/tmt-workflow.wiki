@@ -1,1 +1,1 @@
-**tmt-workflow** 支持直接生成 zip 包，只需执行 `gulp zip` 即可，会先调用 `gulp build` 生成 `dist` 目录，再将 dist 目录打包压缩，最后删除。
+**tmt-workflow** 支持直接生成 zip 包，只需执行 `gulp zip` 即可，会先调用 `gulp build_dist` 生成 `dist` 目录，再将 dist 目录打包压缩，最后删除。
