@@ -98,12 +98,13 @@ BEM代表**“块（block）,元素（element）,修饰符（modifier）”**,�
 
 使用**推荐**的嵌套写法
 
-**不推荐：**
+**常规写法：**
 
 ```css
 .xxx{}
 .xxx__item{}
 .xxx__item_current{}
+// 嵌套写法
 .xxx__item_current .mod-xxx__link{}`
 ```
 
@@ -116,6 +117,8 @@ BEM代表**“块（block）,元素（element）,修饰符（modifier）”**,�
 .xxx__product-name{}
 .xxx__link{}
 .xxx__ming-zi-ke-yi-hen-chang{}
+
+// 嵌套写法
 .xxx__item_current{
     .xxx__link{}
 }
