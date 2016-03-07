@@ -22,6 +22,7 @@ REM（Font size of the root element）是指相对于根元素的字体大小的
 1. `<html>` 根节点默认 `font-size` = `20px`
 2. 视觉稿默认宽度为 `375px`（即 iPhone 6 尺寸）
 3. 其它屏幕宽度以 iPhone 6 的视觉为为基准，进行等比缩放
+4. rem 单位生效范围为所有内联、外联样式的 CSS 属性值，`1px` 除外
 
 ### tmt-workflow REM 方案使用思路
 
