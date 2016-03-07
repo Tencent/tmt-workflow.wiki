@@ -10,7 +10,7 @@
     "reversion": true
 }
 ```
-**2. 执行 `gulp build` 即可**
+**2. 执行 `gulp build_dist` 即可**
 
 `tmt-workflow` 会根据你的每次修改，根据内容生成相应的 md5,并更新样式文件和 html 文件等所有引用的资源，你只需将其直接上传即可，勿需其他额外操作，文件的 manifest.json 文件如下：
 
