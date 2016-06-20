@@ -105,7 +105,7 @@ BEM代表**“块（block）,元素（element）,修饰符（modifier）”**,�
 .xxx__item{}
 .xxx__item_current{}
 // 嵌套写法
-.xxx__item_current .mod-xxx__link{}`
+.xxx__item_current .mod-xxx__link{}
 ```
 
 **推荐：**
