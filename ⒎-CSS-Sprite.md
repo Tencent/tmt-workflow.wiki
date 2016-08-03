@@ -20,7 +20,7 @@
 }
 ```
 
-如果图片支持 @2x，可以命名为 `icon-twitter.png@2x.png` 一起放入 slice 目录中，合并后会加入 media query：
+如果图片支持 @2x，可以命名为 `icon-twitter@2x.png` 一起放入 slice 目录中，合并后会加入 media query：
 
 ```css
 @media only screen and (-webkit-min-device-pixel-ratio: 2),
