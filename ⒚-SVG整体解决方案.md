@@ -90,4 +90,6 @@ html 中利用 image 标签 src 在支持 svg 的浏览器不会被渲染，在�
  3. 若在 svg 中直接引用图片没有在后缀加上?i或?s，本流程会只进行降级，不进行内联或 symbol 处理
  4. 本流程压缩使用 svgo，具体配置详见代码，默认不删除 title，此便签在语义化和无障碍会有一定作用。
  5. 方案 3 使用 use 引用打包的 svg 文件中的 path，如果 symbol 中的 path 有 fill 属性填充颜色，css 的.icon use{fill:red}优先级没有内联的 fill 高，所以如果有换色需求需要手动删掉 svg 文件中的 fill 属性。
- 6. 方案 2 由于 svgo 会将多余的 id 删除，建议在 svgo 对应需要操作的 path 中加上 data-id，进行 path 操作。
+ 6. 方案 2 内联到 html 的 svg片段由于 svgo 会将多余的 id 删除，建议在 svgo 对应需要操作的 path 中加上 data-id，进行 path 操作。
+
+### 详细操作方案细节在 project/html/index.html 有具体案例，请移动安装操作：）
