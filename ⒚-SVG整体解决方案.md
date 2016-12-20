@@ -81,5 +81,6 @@ html 中利用 image 标签 src 在支持 svg 的浏览器不会被渲染，在�
 ### 注意点
 
  1. svg 图片一定是放在 img 目录下才会被处理
- 2. 使用的时候一定是 `background-image` 属性才会被识别匹配
- 3. 若在 svg 中直接引用图片，本流程会只进行降级，不进行内联或symbol处理
+ 2. 当作背景使用的时候一定是 `background-image` 属性才会被识别匹配
+ 3. 若在 svg 中直接引用图片，本流程会只进行降级，不进行内联或 symbol 处理
+ 4. 由于 symbol 方案使用 use 引用打包的 svg 文件中的 path，如果 symbol 中的 path 有 fill 属性填充颜色，css 的.icon use{fill:red}优先级没有内联的 fill 高，所以如果有换色需求需要手动删掉 svg 文件中的 fill 属性。
