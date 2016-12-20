@@ -1,5 +1,6 @@
 如果你正在使用 tmt-workflow，那么当你运行 `gulp build_dist` 的时候，img 目录下的svg会根据使用方法的不同做不同的编译。
 本方案解决 svg 在使用上机械重复的一些工作，解放劳动力。
+具体使用方案和 demo 请移步首页使用 npm 进行安装。
 
 ## 功能介绍
 
@@ -105,5 +106,3 @@ html 中利用 image 标签 src 在支持 svg 的浏览器不会被渲染，在�
  4. 本流程压缩使用 svgo，具体配置详见代码，默认不删除 title，此便签在语义化和无障碍会有一定作用。
  5. 方案 3 使用 use 引用打包的 svg 文件中的 path，如果 symbol 中的 path 有 fill 属性填充颜色，css 的.icon use{fill:red}优先级没有内联的 fill 高，所以如果有换色需求需要手动删掉 svg 文件中的 fill 属性。
  6. 方案 2 内联到 html 的 svg片段由于 svgo 会将多余的 id 删除，建议在 svgo 对应需要操作的 path 中加上 data-id，进行 path 操作。
-
-### 详细操作方案细节在 project/html/index.html 有具体案例，请移动安装操作：）
