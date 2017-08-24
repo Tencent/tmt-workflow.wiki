@@ -1,3 +1,6 @@
+查看 demo：
+http://weflow.io/demo/html/doc.html
+
 #### 启用 webp: 
 **1. 打开 `.tmtworkflowrc`, 开启配置：**
 ```
