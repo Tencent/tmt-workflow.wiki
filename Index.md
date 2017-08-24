@@ -1,3 +1,5 @@
+查看 demo：http://weflow.io/demo/html/doc.html
+
 **tmt-workflow** 是一个基于 [gulp(gulp4)](https://github.com/gulpjs/gulp/tree/4.0) 、跨平台(Mac&Win)、高效、可定制的前端工作流程。
 
 ## 功能说明
