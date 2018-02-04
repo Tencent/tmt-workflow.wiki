@@ -7,7 +7,7 @@
 
 ```css
 .icon-word {
-    background-image: url('../slice/icon-twitter.png');
+    background-image: url(../slice/icon-twitter.png);
 }
 ```
 
@@ -15,7 +15,7 @@
 
 ```css
 .icon-word {
-    background-image: url('../sprite/style-index.png');
+    background-image: url(../sprite/style-index.png);
     background-position: 20px 20px;
 }
 ```
